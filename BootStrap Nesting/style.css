@@ -1,0 +1,30 @@
+.container{
+    border: 2px solid black;
+}
+
+.box1{
+    background-color: yellow;
+    min-height: 200px;
+}
+
+.box2{
+    background-color: aqua;
+    min-height: 200px;
+}
+
+.box3{
+    background-color: green;
+    min-height: 100px;
+}
+.box4{
+    background-color: red;
+    min-height: 100px;
+}
+.box5{
+    background-color: blue;
+    min-height: 100px;
+}
+.box6{
+    background-color: blueviolet;
+    min-height: 100px;
+}

@@ -1,0 +1,17 @@
+.container{
+    border: 3px solid red;
+}
+
+.box1{
+    background-color: orange;
+}
+
+.box2{
+    background-color: blueviolet;
+}
+.box3{
+    background-color: burlywood;
+}
+.box4{
+    background-color: green;
+}

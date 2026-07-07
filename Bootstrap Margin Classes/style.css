@@ -1,0 +1,8 @@
+.container{
+    border: 3px solid red ;
+}
+
+.box1{
+    background-color: orange;
+    min-height: 100px;
+}

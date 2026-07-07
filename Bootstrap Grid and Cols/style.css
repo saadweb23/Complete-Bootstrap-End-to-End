@@ -1,0 +1,25 @@
+.box{
+    min-height: 250px;
+    
+}
+
+.container{
+    border: 3px solid red;
+}
+
+.box1{
+    background-color: orange;
+}
+
+.box2{
+    background-color: red;
+
+}
+
+.box3{
+    background-color: blue;
+}
+
+.box4{
+    background-color: aqua;
+}

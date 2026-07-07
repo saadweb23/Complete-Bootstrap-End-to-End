@@ -1,0 +1,24 @@
+.container{
+    border: 2px solid red;
+}
+
+.row{
+    height: 500px;
+}
+
+.box1{
+    background-color: orange;
+    
+}
+
+ .box2{
+    background-color: brown;
+    height: 300px;
+}
+/*
+.box3{
+    background-color: aqua;
+}
+.box4{
+    background-color: royalblue;
+} */
